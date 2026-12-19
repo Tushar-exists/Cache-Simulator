@@ -1,5 +1,41 @@
-# Cache-Simulator ( Made with Love - Tushar :) )
-Cache Memory is a special very high-speed memory. It is used to speed up and synchronizing with high-speed CPU. Cache memory is costlier than main memory or disk memory but economical than CPU registers. Cache memory is an extremely fast memory type that acts as a buffer between RAM and the CPU. It holds frequently requested data and instructions so that they are immediately available to the CPU when needed. Cache memory is used to reduce the average time to access data from the Main memory. The cache is a smaller and faster memory which stores copies of the data from frequently used main memory locations. There are various different independent caches in a CPU, which store instructions and data.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
+    <img src="assets/readme/hero-light.svg" alt="Cache Simulator: see why a memory access hits or misses" width="100%">
+  </picture>
+</p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/C%2B%2B-16181d?style=flat-square" alt="C++">
+</p>
 
-The data or contents of the main memory that are used frequently by CPU are stored in the cache memory so that the processor can easily access that data in a shorter time. Whenever the CPU needs to access memory, it first checks the cache memory. If the data is not found in cache memory, then the CPU moves into the main memory. In this project, we aim to simulate the working of a cache memory, implementing different types of mapping, and hence, determine and analyse the performance of the cache memory by calculating the hit ratio, compulsory misses, capacity misses, and conflict misses.
+<p align="center">Sends a million memory accesses through a simulated cache, then tells you what hit and why the rest missed.</p>
+
+| Choose | Options |
+|---|---|
+| **Mapping** | Direct, set associative (2, 4, 8 or 16 ways), fully associative |
+| **Replacement** | LRU, LFU, FIFO or random, for fully associative |
+| **Block size** | 4 to 128 bytes |
+| **Cache size** | 1 to 64 KB |
+
+It reports hits, and compulsory, capacity and conflict misses.
+
+<details>
+<summary><b>Run it locally</b></summary>
+
+<br>
+
+It asks for each setting when it starts.
+
+```bash
+git clone https://github.com/Tushar-exists/Cache-Simulator.git
+cd Cache-Simulator
+g++ -O2 cache.cpp -o cache
+./cache
+```
+
+</details>
+
+---
+
+<p align="center"><sub>Built by <a href="https://github.com/Tushar-exists">Tushar Kumar Bhushan</a></sub></p>
